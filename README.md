@@ -51,7 +51,7 @@ For a write request, the guarded tool stores the exact SQL in `pending_write`. T
 ## Project structure
 
 ```text
-GenAI_Project/
+GenAI-Project/
 ├── apps/
 │   └── sql_agent/
 │       ├── tests/
@@ -67,10 +67,17 @@ GenAI_Project/
 │       ├── display.py     # Final-response filtering and formatting
 │       ├── guardrails.py  # SQL parsing, allow-list, blocklist, and read caps
 │       └── tools.py       # Guarded replacement for sql_db_query
+├── src/
+│   └── genai_project/
+│       └── __init__.py    # Package entry point
 ├── .env.example           # Environment-variable template
+├── .gitattributes
 ├── .gitignore
+├── .python-version        # 3.12
+├── pyproject.toml         # Project metadata and dependencies
+├── requirements.txt
 ├── README.md
-└── requirements.txt
+└── uv.lock                # Locked dependency versions
 ```
 
 ## Requirements
@@ -86,6 +93,13 @@ google_genai:gemini-3.5-flash-lite
 ```
 
 ## Local setup
+
+Clone the repository first:
+
+```powershell
+git clone https://github.com/sathwik-alluri/GenAI-Project.git
+cd GenAI-Project
+```
 
 Run all commands from the repository root, the directory containing `requirements.txt`.
 
