@@ -82,7 +82,7 @@ GenAI-Project/
 
 ## Requirements
 
-- Python 3.11 or later
+- Python 3.12 or later
 - Git
 - A Google Gemini API key
 
